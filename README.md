@@ -62,7 +62,6 @@ Store the original URL first, then collect the text with tooling or manual verif
 - [x] 10 experts selected
 - [x] Source manifest created
 - [x] YouTube video manifest created
-- [ ] YouTube transcripts fetched
-  - transcript fetch attempted; blocked by YouTube IP restrictions and logged in `data/transcript_errors.csv`
+- [x] YouTube transcripts fetched
 - [x] LinkedIn post files completed
 - [x] Additional notes synthesized
