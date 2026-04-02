@@ -1,14 +1,14 @@
-import os
+from pathlib import Path
 import csv
 import re
-from pathlib import Path
-
+import os
 import requests
 
 INPUT_CSV = "data/youtube_videos.csv"
-OUTPUT_DIR = Path("research/other/youtube-metadata")
-ERROR_CSV = "data/youtube_metadata_errors.csv"
-API_KEY = os.getenv("AIzaSyAT6J9Bh7GazRR4qPgHUI2z32aHm51zVZg")
+OUTPUT_DIR = Path("research/youtube-transcripts")
+ERROR_CSV = "data/transcript_errors.csv"
+
+SUPADATA_API_KEY = os.getenv("SUPADATA_API_KEY")
 
 def extract_video_id(url: str) -> str:
     patterns = [
@@ -19,46 +19,34 @@ def extract_video_id(url: str) -> str:
         match = re.search(pattern, url)
         if match:
             return match.group(1)
-    raise ValueError(f"Could not parse video id from: {url}")
+    raise ValueError(f"Invalid URL: {url}")
 
 def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
-def fetch_video_metadata(video_id: str) -> dict:
-    if not API_KEY:
-        raise RuntimeError("YOUTUBE_API_KEY is not set")
+def fetch_transcript(url: str) -> str:
+    if not SUPADATA_API_KEY:
+        raise RuntimeError("SUPADATA_API_KEY not set")
 
-    url = "https://www.googleapis.com/youtube/v3/videos"
-    params = {
-        "part": "snippet,statistics,contentDetails",
-        "id": video_id,
-        "key": API_KEY,
-    }
+    res = requests.get(
+        "https://api.supadata.ai/v1/transcript",
+        params={"url": url},
+        headers={"x-api-key": SUPADATA_API_KEY},
+        timeout=60
+    )
+    res.raise_for_status()
+    data = res.json()
 
-    response = requests.get(url, params=params, timeout=60)
-    response.raise_for_status()
-    data = response.json()
+    if "content" in data:
+        return data["content"]
 
-    items = data.get("items", [])
-    if not items:
-        raise RuntimeError(f"No metadata found for video_id={video_id}")
+    if "transcript" in data:
+        if isinstance(data["transcript"], str):
+            return data["transcript"]
+        if isinstance(data["transcript"], list):
+            return "\n".join([x.get("text", "") for x in data["transcript"]])
 
-    item = items[0]
-    snippet = item.get("snippet", {})
-    statistics = item.get("statistics", {})
-    content_details = item.get("contentDetails", {})
-
-    return {
-        "title": snippet.get("title", ""),
-        "channel_title": snippet.get("channelTitle", ""),
-        "published_at": snippet.get("publishedAt", ""),
-        "description": snippet.get("description", ""),
-        "tags": snippet.get("tags", []),
-        "view_count": statistics.get("viewCount", ""),
-        "like_count": statistics.get("likeCount", ""),
-        "comment_count": statistics.get("commentCount", ""),
-        "duration": content_details.get("duration", ""),
-    }
+    raise RuntimeError("Transcript not found")
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 errors = []
@@ -67,62 +55,49 @@ with open(INPUT_CSV, newline="", encoding="utf-8") as f:
     reader = csv.DictReader(f)
     for row in reader:
         author = row["author"]
-        video_title = row["video_title"]
+        title = row["video_title"]
         url = row["url"]
 
         try:
             video_id = extract_video_id(url)
-            meta = fetch_video_metadata(video_id)
+            transcript = fetch_transcript(url)
 
             author_dir = OUTPUT_DIR / slugify(author)
             author_dir.mkdir(parents=True, exist_ok=True)
 
-            out_file = author_dir / f"{slugify(video_title)}.md"
-            out_file.write_text(
-f"""---
+            file_path = author_dir / f"{slugify(title)}.md"
+
+            file_path.write_text(f"""---
 author: {author}
 platform: YouTube
-video_title: {video_title}
+video_title: {title}
 url: {url}
 video_id: {video_id}
-metadata_source: YouTube Data API v3
+transcript_source: supadata
 status: collected
 ---
 
-## Metadata
-- Title: {meta["title"]}
-- Channel: {meta["channel_title"]}
-- Published at: {meta["published_at"]}
-- Duration: {meta["duration"]}
-- Views: {meta["view_count"]}
-- Likes: {meta["like_count"]}
-- Comments: {meta["comment_count"]}
+## Summary
+TODO
 
-## Tags
-{", ".join(meta["tags"]) if meta["tags"] else "No tags available"}
+## Transcript
+{transcript}
+""", encoding="utf-8")
 
-## Description
-{meta["description"]}
-""",
-                encoding="utf-8",
-            )
-            print(f"Saved: {out_file}")
+            print(f"Saved: {file_path}")
 
         except Exception as e:
             errors.append({
                 "author": author,
-                "video_title": video_title,
+                "video_title": title,
                 "url": url,
-                "error": str(e),
+                "error": str(e)
             })
 
 if errors:
     with open(ERROR_CSV, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(
-            f,
-            fieldnames=["author", "video_title", "url", "error"],
-        )
+        writer = csv.DictWriter(f, fieldnames=["author", "video_title", "url", "error"])
         writer.writeheader()
         writer.writerows(errors)
 
-print("Done.")
+print("Done transcripts.")

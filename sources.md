@@ -144,3 +144,10 @@ All links below are original public sources verified on 2026-04-02.
   - Strong on audience behavior, zero-click marketing, and how marketers should interpret AI usage patterns
 - Brief annotation:
   - Important for connecting AI-powered content production to real audience behavior
+
+
+## Data Collection
+
+- YouTube metadata collected via YouTube Data API v3
+- YouTube transcript fetching attempted via transcript API workflow
+- LinkedIn posts collected manually from verified public sources
