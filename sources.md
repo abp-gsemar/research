@@ -1,131 +1,146 @@
 # Expert Sources — AI-Powered SEO Content Production
 
-This document lists the 10 experts selected for this research project. The goal was to prioritize practitioners actively sharing real workflows, experiments, and strategic thinking around SEO, AI-assisted content systems, search visibility, and content distribution.
+All links below are original public sources verified on 2026-04-02.
 
 ---
 
 ## 1. Kevin Indig
-- Role: SEO & Growth Advisor
-- Primary Channels:
-  - LinkedIn: https://www.linkedin.com/in/kevinindig/
+- Role: SEO / Growth Advisor
+- Main links:
+  - LinkedIn profile: https://de.linkedin.com/in/kevinindig
   - Website: https://www.kevin-indig.com/
+- Recent original sources:
+  - https://www.linkedin.com/posts/kevinindig_how-to-show-up-in-ai-search-activity-7441126294756552704-liwD
 - Why chosen:
-  - Strong voice on AI search, brand visibility, content systems, and trust signals
-  - Consistently publishes strategic insights that go beyond surface-level SEO tactics
-- Contribution to this research:
-  - Useful for understanding how AI is shifting SEO from keyword targeting to authority and visibility systems
+  - Strong voice on AI search visibility, trust, and conversational discovery systems
+- Brief annotation:
+  - Focuses on how brands show up in AI search and where marketers miss the basics
 
 ---
 
 ## 2. Bernard Huang
-- Role: Co-founder, Clearscope
-- Primary Channels:
-  - LinkedIn: https://www.linkedin.com/in/bernardjhuang/
+- Role: Founder, Clearscope
+- Main links:
+  - LinkedIn profile: https://www.linkedin.com/in/bernardjhuang
   - Company: https://www.clearscope.io/
+- Recent original sources:
+  - https://www.linkedin.com/posts/bernardjhuang_if-seo-tracking-keywords-then-aeo-tracking-activity-7424551520656039936-Lhe1
 - Why chosen:
-  - Deep relevance to content optimization and AI-assisted content workflows
-  - Combines operator-level understanding with product-driven SEO insight
-- Contribution to this research:
-  - Strong source for content quality systems and optimization frameworks
+  - Strong operator view on AEO/GEO measurement and content optimization
+- Brief annotation:
+  - Frames AEO as prompt tracking and discusses how difficult prompt volume measurement still is
 
 ---
 
-## 3. Brian Dean
-- Role: SEO Educator and Operator
-- Primary Channels:
-  - YouTube: https://www.youtube.com/@BrianDean
-  - Website: https://backlinko.com/
+## 3. Ross Simmonds
+- Role: CEO, Foundation / Distribution.ai
+- Main links:
+  - LinkedIn profile: https://ca.linkedin.com/in/rosssimmonds
+  - Website: https://rosssimmonds.com/
+  - YouTube: https://www.youtube.com/channel/UCtg49RXJ7nSfEudai4yyDcA
+- Recent original sources:
+  - https://www.linkedin.com/posts/rosssimmonds_marketers-in-2020-we-need-more-content-activity-7428524688479453184-2x8w
 - Why chosen:
-  - Highly respected for turning SEO concepts into structured, actionable frameworks
-  - A good benchmark for comparing classic SEO systems with AI-era adaptations
-- Contribution to this research:
-  - Useful for foundational SEO systems, content frameworks, and ranking logic
+  - Strong content distribution perspective for the AI era
+- Brief annotation:
+  - Emphasizes that content creation alone is not enough; differentiated content and distribution matter
 
 ---
 
-## 4. Ross Simmonds
-- Role: Content Distribution Strategist
-- Primary Channels:
-  - LinkedIn: https://www.linkedin.com/in/rosssimmonds/
-  - Website: https://foundationinc.co/
+## 4. Aleyda Solís
+- Role: SEO Consultant, Founder of Orainti / SEOFOMO
+- Main links:
+  - LinkedIn profile: https://www.linkedin.com/in/aleyda
+  - Website: https://www.aleydasolis.com/en/
+  - SEOFOMO hub: https://hub.seofomo.co/
+- Recent original sources:
+  - https://www.linkedin.com/posts/aleyda_seofomo-activity-7353160508755140608-wU-Q
 - Why chosen:
-  - Strong practitioner in content distribution and amplification
-  - Important because AI SEO is not just about production, but also reach and leverage
-- Contribution to this research:
-  - Valuable for distribution-first thinking and content leverage strategies
+  - Grounded, implementation-focused SEO voice connecting AI search with technical and content fundamentals
+- Brief annotation:
+  - Reinforces that showing up in AI search still depends heavily on crawlability and strong SEO basics
 
 ---
 
-## 5. Amanda Milligan
-- Role: SEO & Content Strategist
-- Primary Channels:
-  - LinkedIn: https://www.linkedin.com/in/amandamilligan/
-  - Website: https://www.frontrunnercontent.com/
+## 5. Lily Ray
+- Role: VP SEO Strategy, Amsive
+- Main links:
+  - LinkedIn profile: https://www.linkedin.com/in/lily-ray-44755615
+  - Amsive author page: https://www.amsive.com/insights/author/lily-ray/
+  - Substack: https://lilyraynyc.substack.com/
+- Recent original sources:
+  - https://www.linkedin.com/posts/lily-ray-44755615_a-reflection-on-seo-geo-ai-search-in-2025-activity-7419213086412251136-etQU
 - Why chosen:
-  - Strong on authority-building, content storytelling, and modern SEO strategy
-  - Offers a more editorial and brand-focused lens on search visibility
-- Contribution to this research:
-  - Useful for connecting AI workflows with quality, originality, and content trust
+  - Strong grounded perspective on SEO, GEO, and AI search realities
+- Brief annotation:
+  - Useful for separating hype from durable SEO principles
 
 ---
 
-## 6. Luke Thorn
-- Role: SEO Practitioner
-- Primary Channels:
-  - LinkedIn: https://www.linkedin.com/in/lukethorn/
+## 6. Rand Fishkin
+- Role: Co-founder, SparkToro
+- Main links:
+  - LinkedIn profile: https://www.linkedin.com/in/randfishkin
+  - Website: https://sparktoro.com/
+- Recent original sources:
+  - https://www.linkedin.com/posts/randfishkin_the-q4-2025-state-of-search-from-datos-a-activity-7422003466606239744-UsJ7
 - Why chosen:
-  - Tactical, workflow-oriented, and close to real execution
-  - Brings practical AI SEO experimentation rather than broad theory
-- Contribution to this research:
-  - Useful for understanding day-to-day AI-assisted SEO production workflows
+  - Strong data-led perspective on search behavior, zero-click trends, and AI discovery
+- Brief annotation:
+  - Helps frame how user behavior is shifting, not just how content is produced
 
 ---
 
 ## 7. Julian Goldie
-- Role: AI SEO Educator and YouTuber
-- Primary Channels:
+- Role: AI SEO creator / educator
+- Main links:
+  - LinkedIn profile: https://uk.linkedin.com/in/juliangoldieseo
   - YouTube: https://www.youtube.com/@JulianGoldieSEO
-  - LinkedIn: https://www.linkedin.com/in/juliangoldie/
+- Recent original sources:
+  - https://www.linkedin.com/posts/juliangoldieseo_seo-died-in-2025-heres-how-ai-activity-7431620658851184640-segx
 - Why chosen:
-  - Active in publishing AI SEO experiments, ranking tactics, and systemized workflows
-  - Useful source for practical, current, test-driven ideas
-- Contribution to this research:
-  - Strong source for AI SEO experimentation and process design
+  - Very active on practical AI SEO workflows and tool-led execution
+- Brief annotation:
+  - Good source for AI-assisted content systems and ranking process ideas
 
 ---
 
-## 8. Harry Sanders
-- Role: SEO Agency Founder
-- Primary Channels:
-  - LinkedIn: https://www.linkedin.com/in/harrysanders/
-  - Company: https://www.studioso.co/
-- Why chosen:
-  - Offers strong operator perspective grounded in real SEO work
-  - Important counterbalance to hype-heavy AI content
-- Contribution to this research:
-  - Useful for separating durable SEO fundamentals from trend-driven noise
-
----
-
-## 9. Cameron Kit Robinson
-- Role: Content & AI Search Strategist
-- Primary Channels:
-  - LinkedIn: https://www.linkedin.com/in/cameronrobinson/
-- Why chosen:
-  - Relevant voice on AI search behavior and future-facing content systems
-  - Good addition for perspective on where search and content are headed
-- Contribution to this research:
-  - Useful for understanding the strategic direction of AI-mediated discovery
-
----
-
-## 10. Matt Diggity
-- Role: SEO Operator and Educator
-- Primary Channels:
-  - YouTube: https://www.youtube.com/@MattDiggitySEO
+## 8. Matt Diggity
+- Role: SEO operator / educator
+- Main links:
+  - LinkedIn profile: https://th.linkedin.com/in/mattdiggityseo
+  - YouTube: https://www.youtube.com/MattDiggity
   - Website: https://diggitymarketing.com/
+- Recent original sources:
+  - https://www.linkedin.com/posts/mattdiggityseo_the-biggest-seo-lie-of-2025-ai-content-activity-7323282594161164288-jNat
 - Why chosen:
-  - Strong on scaling SEO systems, monetization, and operational execution
-  - Useful for understanding how content production systems scale in practice
-- Contribution to this research:
-  - Valuable for systemization, scale, and SEO operations
+  - Operator-focused, test-driven, and useful for scalable SEO systems
+- Brief annotation:
+  - Useful for scaling, traffic systems, and practical ranking execution
+
+---
+
+## 9. Tom Niezgoda
+- Role: Co-founder & CMO, Surfer
+- Main links:
+  - LinkedIn profile: https://www.linkedin.com/in/niezgoda-tomasz/
+- Recent original sources:
+  - https://www.linkedin.com/posts/niezgoda-tomasz_ai-seo-after-the-hype-what-actually-works-activity-7420149486062288896-15UO
+- Why chosen:
+  - Strong operator lens on what still works after the AI SEO hype cycle
+- Brief annotation:
+  - Useful for connecting AI visibility trends with SEO fundamentals
+
+---
+
+## 10. Amanda Natividad
+- Role: Founder, Zero Click Marketing / VP Marketing, SparkToro
+- Main links:
+  - LinkedIn profile: https://www.linkedin.com/in/amandanat
+  - SparkToro: https://sparktoro.com/blog/
+- Recent original sources:
+  - https://www.linkedin.com/posts/amandanat_our-audience-uses-chatgpt-do-they-though-activity-7436847040535588864-eieQ
+- Why chosen:
+  - Strong on audience behavior, zero-click marketing, and how marketers should interpret AI usage patterns
+- Brief annotation:
+  - Important for connecting AI-powered content production to real audience behavior
