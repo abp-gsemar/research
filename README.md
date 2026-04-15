@@ -1,81 +1,73 @@
 # AI-Powered SEO Content Production Research
 
-This repository collects high-signal public material from practitioners actively publishing about AI-powered SEO content production, AI search visibility, GEO/AEO, content systems, and content distribution.
+This repository documents a research project on **AI-powered SEO content production** and the final **Playbook / SOP** built from that research.
 
-## Why this topic
+The goal of this project is not to collect the largest number of sources, but to collect **high-signal expert material** and turn it into a practical, source-cited operating playbook.
 
-AI is changing how content is created, optimized, discovered, cited, and recommended. I chose this topic because it combines:
+---
 
-- SEO fundamentals
+## Chosen topic
+
+**AI-powered SEO content production**
+
+I chose this topic because it sits at the intersection of:
+- SEO strategy
 - AI-assisted content workflows
-- changing search behavior
-- citation / visibility systems
-- distribution and brand authority
+- editorial quality control
+- search changes driven by AI overviews and answer engines
+
+This is a useful area to study because many teams are publishing more content with AI, but not all of them are building systems that are differentiated, trustworthy, and sustainable.
+
+---
+
+## Final deliverable
+
+The main output of this repository is:
+
+- `playbook.md`
+  - a practical Playbook / SOP for AI-powered SEO content production
+  - every recommendation is tied back to source material
+  - includes **Where experts disagree**
+  - includes **What I rejected and why**
+  - includes **My original ideas**
+  - includes **Weaknesses of this playbook**
+  - includes **Who I would NOT recommend following and why**
+
+This playbook is the final synthesis of the research collected in this repository.
+
+---
 
 ## Why these experts
 
-I prioritized practitioners who:
+The expert set was chosen based on signal quality, not popularity alone.
 
-- actively publish on AI search / SEO / content systems
-- have original frameworks, data, or experiments
-- are useful for building a future playbook
-- represent different angles:
-  - AI visibility
-  - optimization
-  - search behavior
-  - distribution
-  - workflow execution
-  - scale
+I prioritized people who:
+- actively work in SEO, content, growth, or audience development
+- publish practical frameworks, not just generic motivation
+- have clear points of view on AI content, search quality, distribution, or content operations
+- are useful for building a real operating playbook later
 
-## What was collected
+The goal was to combine different strengths:
+- technical SEO
+- search strategy
+- editorial quality
+- content distribution
+- zero-click / audience-building thinking
+- practical AI workflow thinking
 
-- `research/sources.md`
-  - 10 experts
-  - original profile links
-  - recent public source URLs
-  - brief annotations
-- `research/linkedin-posts/`
-  - LinkedIn posts organized by author
-  - original URLs + verified summaries
-- `research/youtube-transcripts/`
-  - transcripts organized by video
-  - fetched using API where possible
-- `research/other/`
-  - notes, themes, and additional materials
-- `research/playbook.md`
-  - playbook / SOP created from the collected materials
-  - includes citations, disagreements, rejected ideas, original ideas, weaknesses, and source skepticism
+---
 
-## Collection method
+## Repository structure
 
-- LinkedIn posts:
-  - original public URLs identified manually from public web results
-  - summarized from publicly visible text unless fully verified
-- YouTube transcripts:
-  - fetched with `youtube-transcript-api`
-  - collection incomplete where YouTube IP restrictions blocked retrieval
-- Repo work:
-  - intended to be executed with Claude Code or Codex
-
-## Quality rule
-
-If full text is not directly verified, do not invent it. Store the original URL first, then collect the text with tooling or manual verification.
-
-## Progress checklist
-
-- [x] Topic selected
-- [x] 10 experts selected
-- [x] Source manifest created
-- [x] YouTube video manifest created
-- [ ] YouTube transcripts fully fetched
-- [x] LinkedIn post files completed
-- [x] Additional notes synthesized
-- [x] Playbook / SOP created
-
-## Playbook
-
-See `research/playbook.md`.
-
-## About
-
-No description, website, or topics provided.
+```text
+.
+├── README.md
+├── playbook.md
+├── data/
+├── research/
+│   ├── sources.md
+│   ├── linkedin-posts/
+│   ├── youtube-transcripts/
+│   └── other/
+├── scripts/
+└── sources.md
